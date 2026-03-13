@@ -26,7 +26,7 @@ docker-compose up --build
 ### After startup:
 
 1. **Frontend**: http://localhost:5173
-2. **Backend API**: http://localhost:5000/api
+2. **Backend API**: http://localhost:5500/api
 3. **Run seed data**:
 ```bash
 docker exec hr-backend node seed.js
